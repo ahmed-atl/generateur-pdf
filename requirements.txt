@@ -1,0 +1,8 @@
+streamlit
+pandas
+reportlab
+pdfrw
+PyPDF2
+requests
+openpyxl
+Pillow
